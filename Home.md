@@ -6,6 +6,15 @@ Welcome to the DSA3101-Group5 wiki!
 # Answers to the 10 business questions
 1200-1500 words - about 120-150 words
 
+1. What are the key factors affecting customer satisfaction and what metrics to use to measure?
+* Data Collection: In our Universal Studios Experience survey, we decided to use a 7-point Likert Scale (1=strongly disagree, 7=strongly agree), as it captures more nuance than a typical 5-point scale. This is helpful as it would allow respondents to express their satisfaction more precisely. At the same time, it allows us to apply the Net Promoter Score(NPS) and the Customer Satisfaction Score Metric(CSAT). While these Metrics usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (such as a 5-point scale) and too many (such as a 10-point scale). Therefore, the 7-point Likert scale allows us to generate meaningful data without overwhelming respondents with too many choices. Further, other studies related to customer satisfaction at theme parks have used a similar 7-point scale (Godovykh et al., 2019)
+*Key Insight: From analysis of results from NPS and CSAT, we discovered that visitors to Universal Studios Singapore have lower customer loyalty are more unlikely to revisit. Furthermore, while customers are usually satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(fast/express pass).
+*Business Impact:
+  *Provide better solutions to queue/wait-times like virtual lines to improve customer satisfaction and loyalty(Godovykh et.al, 2019)
+  *Enhance Customer Loyalty/Retention through loyalty programs.
+  *Optimize Pricing to change cost perception through bundle deals and loyalty programs
+
+
 7. How to optimize attraction layouts and schedule?
 * Data and Analysis: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
 * Key Insight: Reducing perceived wait times (Blumenfeld, 2022) without altering physical infrastructure proves profitable since prolonged wait times drive increased Fast Pass sales (Hernandez-Maskivker et al., 2016)and higher spending on food and merchandise while maintaining consumer satisfaction. Encouraging online ordering for food (Florida, 2024) and merchandise reduces friction caused by physical queues, thus boosting sales opportunities. 
@@ -29,3 +38,7 @@ Omnico. (2018, June 26). 75% of US theme park visitors won’t buy food and beve
 Blumenfeld, J. (2022, February 15). Attraction wait times skewer perceived value. Arival. https://arival.travel/article/attraction-waiting-times-skewer-perceived-value/
 Hernandez-Maskivker, G., Ryan, G., & a del Mar Pàmies, M. (2016). Waiting Times At Theme Parks: How Managers Interpret Waiting. TOURISMOS: AN INTERNATIONAL MULTIDISCIPLINARY JOURNAL OF TOURISM, 11(4), 158–184.
 Florida, U. of S. (2024). Digital food ordering drives increased indulgence and spending, USF Study reveals. Welcome to the University of South Florida. https://www.usf.edu/news/2024/digital-food-ordering-drives-increased-indulgence-and-spending-usf-study-reveals.aspx
+
+Godovykh, M., Milman, A., & Tasci, A. D. A. (2019). Theme park experience: Factors
+explaining amount of pleasure from a visit, time allocation for activities, perceived value,
+queuing quality, satisfaction, and loyalty. Journal of Tourism and Leisure Studies, 4(2), 1-21.
