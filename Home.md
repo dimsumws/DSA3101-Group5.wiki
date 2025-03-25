@@ -7,12 +7,12 @@ Welcome to the DSA3101-Group5 wiki!
 1200-1500 words - about 120-150 words
 
 1. What are the key factors affecting customer satisfaction and what metrics to use to measure?
-* Data Collection: In our Universal Studios Experience survey, we decided to use a 7-point Likert Scale (1=strongly disagree, 7=strongly agree). We chose this as it allows us to apply the Net Promoter Score (NPS) and the Customer Satisfaction Score Metric (CSAT). While these Metrics usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (such as a 5-point scale) and too many (such as a 10-point scale). Therefore, the 7-point Likert scale allows us to generate meaningful data without overwhelming respondents with too many choices. Further, other studies related to customer satisfaction at theme parks have used a similar 7-point scale (Godovykh et al., 2019)
-* Key Insight: From analysis of results from NPS and CSAT, we discovered that visitors to Universal Studios Singapore have lower customer loyalty are more unlikely to revisit. Furthermore, while customers are usually satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(fast/express pass).
+* Data Collection: Using a 7-point Likert Scale (1=strongly disagree, 7=strongly agree) allows us to apply the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) metric. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point scale) and too many (10-point scale), thus allowing us to generate meaningful data without overwhelming respondents with too many choices.
+* Key Insight: NPS and CSAT, indicates that visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
 * Business Impact:
-  * Provide better solutions to queue/wait-times like virtual lines to improve customer satisfaction and loyalty(Godovykh et.al, 2019)
-  * Enhance Customer Loyalty/Retention through loyalty programs.
-  * Optimize Pricing to change cost perception through bundle deals and loyalty programs
+  * Provide better solutions to wait-times like virtual lines (Godovykh et.al, 2019)
+  * Enhance Customer Loyalty/Retention through loyalty programs and addressing dissatisfaction at touchpoints
+
 
 2. How to do guest segmentation?
 * Data and Analysis: We used guest demographics and behavioural attributes to build a model predicting spender type using Random Forest. As our survey responses are low, variance is a major concern in this prediction problem, hence ensemble methods like Random Forest helps reduce the variance. The top 5 influential features of spender type were preferred ride intensity, age, gender, frequency of visit and monthly income. 
