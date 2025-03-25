@@ -14,6 +14,13 @@ Welcome to the DSA3101-Group5 wiki!
   * Enhance Customer Loyalty/Retention through loyalty programs.
   * Optimize Pricing to change cost perception through bundle deals and loyalty programs
 
+6. Building Demand Prediction Models for Attractions and Services.
+* Data and Analysis: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings (e.g., rainfall, temperature, humidity), and event data (2017–2025) to build a predictive model for wait times at Universal Studios Singapore. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
+* Key Insights: Using Gradient Boosting, our model achieved strong performance (RMSE: 2.48, R²: 0.92). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
+* Business Impact:
+  * Improves staff and resource planning through accurate daily demand forecasts; can be extended to intraday ride-level predictions.
+  * Enables integration with workforce optimization tools to dynamically adjust staffing, reduce wait times, and enhance guest experience.
+  * Methodology is adaptable to other demand-related variables (e.g., attendance, revenue), supporting broader operational forecasting across the park.
 
 7. How to optimize attraction layouts and schedule?
 * Data and Analysis: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
