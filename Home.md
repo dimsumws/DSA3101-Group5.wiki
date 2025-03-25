@@ -16,7 +16,12 @@ Welcome to the DSA3101-Group5 wiki!
 
 6. Building Demand Prediction Models for Attractions and Services.
 * Data and Analysis: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
-* Key Insights: Our finalized model achieved strong performance (RMSE: 2.48, R²: 0.92). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/aca79801-608b-413a-9423-f78eb887df2e" alt="Wait Demand Prediction Model Chart" />
+</p>
+
+* Key Insights: Our finalized model achieved strong performance (RMSE: 2.48, R²: 0.915). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
 * Business Impact:
   * Improves staff and resource planning through accurate daily demand forecasts; can be extended to intraday ride-level predictions.
   * Enables integration with workforce optimization tools to dynamically adjust staffing, reduce wait times, and enhance guest experience.
