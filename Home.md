@@ -17,15 +17,24 @@ Welcome to the DSA3101-Group5 wiki!
 6. Building Demand Prediction Models for Attractions and Services.
 * Data and Analysis: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
 
-<p align="center">
-<img src="https://github.com/user-attachments/assets/f58cd5e2-62e0-4446-af9a-a55cfff45898" alt="Wait Demand Prediction Model Chart" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/f58cd5e2-62e0-4446-af9a-a55cfff45898" width="400"/><br/>
+      <sub><b>Fig _:</b> Gradient Boosting Actual vs Predicted on Daily Ride Wait Times</sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3e7d0f3e-7bf0-4984-89cf-0efad8bcbce2" width="400"/><br/>
+      <sub><b>Fig _:</b> Gradient Boosting Actual vs Predicted on Synthetic Daily Attendance Data</sub>
+    </td>
+  </tr>
+</table>
 
 * Key Insights: Our finalized model achieved strong performance (RMSE: 2.48, R²: 0.915). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
 * Business Impact:
   * Improves staff and resource planning through accurate daily demand forecasts; can be extended to intraday ride-level predictions.
   * Enables integration with workforce optimization tools to dynamically adjust staffing, reduce wait times, and enhance guest experience.
-  * Methodology is adaptable to other demand-related variables (e.g., attendance, revenue), supporting broader operational forecasting across the park.
+  * Methodology is adaptable to other demand-related variables (e.g. Figure _), supporting broader operational forecasting across the park.
 
 7. How to optimize attraction layouts and schedule?
 * Data and Analysis: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
