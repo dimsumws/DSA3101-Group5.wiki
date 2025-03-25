@@ -18,7 +18,7 @@ Welcome to the DSA3101-Group5 wiki!
 * Data and Analysis: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/aca79801-608b-413a-9423-f78eb887df2e" alt="Wait Demand Prediction Model Chart" />
+<img src="https://github.com/user-attachments/assets/f58cd5e2-62e0-4446-af9a-a55cfff45898" alt="Wait Demand Prediction Model Chart" />
 </p>
 
 * Key Insights: Our finalized model achieved strong performance (RMSE: 2.48, R²: 0.915). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
