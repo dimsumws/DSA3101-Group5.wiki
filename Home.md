@@ -14,6 +14,11 @@ Welcome to the DSA3101-Group5 wiki!
   * Enhance Customer Loyalty/Retention through loyalty programs.
   * Optimize Pricing to change cost perception through bundle deals and loyalty programs
 
+2. How to do guest segmentation?
+* Data and Analysis: We used guest demographics and behavioural attributes to build a model predicting spender type using Random Forest. As our survey responses are low, variance is a major concern in this prediction problem, hence ensemble methods like Random Forest helps reduce the variance. The top 5 influential features of spender type were preferred ride intensity, age, gender, frequency of visit and monthly income. 
+* Key Insight: Guests who are adults and visit theme parks fewer than once every year who prefer medium and high intensity rides are more likely to be high spenders. We have defined high spenders as guests who spend the most money on merchandise. 
+* Business Impact: To increase revenue, the business should focus on strategies to entice adult guests to visit their theme park more frequently, such as more frequent renovations of the park and celebrating more special events apart from Halloween and Christmas. 
+
 6. Building Demand Prediction Models for Attractions and Services.
 * Data and Analysis: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
 
