@@ -71,10 +71,10 @@ Marketing strategies have attracted more guests interested in premium and family
 * **Key Insight**: Unsatisfactory review is strongly linked to the following factors: Long wait times, expensive tickets and passes and technical faults. We were able to implement a model that performed great based on our performance metrics. We could expand this model to a live feedback system to capture timely feedback and execute actions to prevent more high-risk interactions.
 
 * **Business Impact**: 
-* Allow USS management to quickly detect potential issues in the theme park and devise immediate action to resolve the situation. 
-* Optimize staff allocation during high traffic periods and improve staff reaction time to incidents likely to negatively affect guest experience. 
-* Guests will be able to give immediate feedback and notice to USS staff when they face issues or potential risks during their time in USS
-* Improve overall guest satisfaction and trust in USS operations and encourage more guests to return to USS with a greater sense of safety.
+  * Allow USS management to quickly detect potential issues in the theme park and devise immediate action to resolve the situation. 
+  * Optimize staff allocation during high traffic periods and improve staff reaction time to incidents likely to negatively affect guest experience. 
+  * Guests will be able to give immediate feedback and notice to USS staff when they face issues or potential risks during their time in USS
+  * Improve overall guest satisfaction and trust in USS operations and encourage more guests to return to USS with a greater sense of safety.
 
 
 
