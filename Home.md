@@ -25,7 +25,9 @@ Welcome to the DSA3101-Group5 wiki!
 ### 4. Impact of Marketing Strategies on Guest Behaviour
 * **Data and Analysis**: We analysed USS’ Instagram posts by classifying them into different marketing categories and evaluating their engagement metrics. We supplemented it with survey responses on guests' marketing preferences and visit motivations.
 * **Key Insight**: Discounts, bundles, and special offers (deals_promotions) are the most effective marketing strategies. The most common reason for visiting among rare, traveler and moderate visitors is to spend time with family and friends (social). Marketing strategies that emphasise exclusive experiences and premium offerings (high_value) and seasonal excitement and fear appeal (halloween) have the highest engagement. Additionally, engagement is higher from July to October. Marketing strategies have attracted more guests interested in premium and family-oriented experiences recently.
-* **Business Impact**: Offer group discounts, which capitalise on the growing demand for family-oriented experiences and align with the main motivation for visiting, while leveraging reduced prices as the most enticing marketing strategy. Host high-value experiences from July to October to encourage increased spending.
+* **Business Impact**: 
+  * Offer group discounts, which capitalise on the growing demand for family-oriented experiences and align with the main motivation for visiting, while 
+  * leveraging reduced prices as the most enticing marketing strategy. Host high-value experiences from July to October to encourage increased spending.
 
 ### 5. External Factors and Guest Segmentation
 * **Data and Analysis**:
