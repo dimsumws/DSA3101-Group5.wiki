@@ -15,7 +15,7 @@ Welcome to the DSA3101-Group5 wiki!
 ### 2. How to do guest segmentation?
 * **Data and Analysis**: We used guest demographics and behavioural attributes to build a model predicting spender type using Random Forest. As our survey responses are low, variance is a major concern in this prediction problem, hence ensemble methods like Random Forest helps reduce the variance. The top 5 influential features of spender type were preferred ride intensity, age, gender, frequency of visit and monthly income. 
 * **Key Insight**: Guests who are adults and visit theme parks fewer than once every year who prefer medium and high intensity rides are more likely to be high spenders. We have defined high spenders as guests who spend the most money on merchandise. 
-* **Business Impact**: To increase revenue, the business should focus on strategies to entice adult guests to visit their theme park more frequently, such as more frequent renovations of the park and celebrating more special events apart from Halloween and Christmas. 
+* **Business Impact**: To increase revenue, the business should focus on strategies to entice high spenders to visit their theme park more frequently.
 
 ### 3. Guest Journey Patterns
 * **Data and Analysis**:
