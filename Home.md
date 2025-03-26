@@ -56,7 +56,7 @@ Welcome to the DSA3101-Group5 wiki!
 
 ### 7. How to optimize attraction layouts and schedule?
 * **Data and Analysis**: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
-* **Key Insight**: Reducing perceived wait times (Blumenfeld, 2022) without altering physical infrastructure proves profitable since prolonged wait times drive increased Fast Pass sales (Hernandez-Maskivker et al., 2016)and higher spending on food and merchandise while maintaining consumer satisfaction. Encouraging online ordering for food (Florida, 2024) and merchandise reduces friction caused by physical queues, thus boosting sales opportunities. 
+* **Key Insight**: Reducing perceived wait times (Blumenfeld, 2022) without altering physical infrastructure proves profitable since prolonged wait times drive increased Fast Pass sales (Hernandez-Maskivker et al., 2016) and higher spending on food and merchandise while maintaining consumer satisfaction. Encouraging online ordering for food (Florida, 2024) and merchandise reduces friction caused by physical queues, thus boosting sales opportunities. 
 * **Business Impact**:
   * Offer interactive entertainment during peak queue times to significantly reduce perceived waiting.
   * Encourage online ordering to bypass physical queues, directly addressing the issue that queues deter purchases.
