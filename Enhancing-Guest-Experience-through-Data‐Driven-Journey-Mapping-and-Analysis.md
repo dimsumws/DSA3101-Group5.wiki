@@ -9,7 +9,7 @@ USS generally receives mixed sentiments towards its attractions and given its sp
 
 ## Our 10 business questions
 
-### Question 1: Key factors affecting customer satisfaction and metrics used?
+### 1: Key factors affecting customer satisfaction and metrics used?
 * **Data Collection**: We used the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) on our Survey results to measure loyalty and satisfaction. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point) and too many (10-point), thus generating meaningful data without overwhelming respondents with too many choices.
 * **Key Insight**: visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
 * **Business Impact**:
