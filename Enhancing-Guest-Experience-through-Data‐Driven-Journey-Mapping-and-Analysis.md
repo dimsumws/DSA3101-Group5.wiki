@@ -41,7 +41,6 @@ Marketing strategies have attracted more guests interested in premium and family
 ### 5. External Factors and Guest Segmentation
 * **Data and Analysis**: We analysed external factors affecting ride wait times using data on wait durations, tourist demographics, weather, and holidays.
 * **Key Insight**: Wait times and tourist numbers peak in February and July, aligning with winter and summer breaks in China. Chinese tourists, Singapore’s top spenders and largest visitor group (STB, 2024), drive these spikes. July sees more younger tourists who prefer higher intensity rides. Rainy days lead to lower wait times and a shift toward lower intensity rides.
-
 * **Business Impact**:
   * With lower intensity rides, it correlates to higher propensity to spend on merchandise and transport.
   * Dry days see a higher proportion of spending on F&B. 
