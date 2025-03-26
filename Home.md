@@ -6,16 +6,17 @@ Welcome to the DSA3101-Group5 wiki!
 ## Our 10 business questions
 
 ### Question 1: Key factors affecting customer satisfaction and what metrics to use?
-* Data Collection: We used the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) to measure loyalty and satisfaction. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point) and too many (10-point), thus generating meaningful data without overwhelming respondents with too many choices.
-* Key Insight: visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
-* Business Impact:
+* **Data Collection**: We used the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) to measure loyalty and satisfaction. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point) and too many (10-point), thus generating meaningful data without overwhelming respondents with too many choices.
+* **Key Insight**: visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
+* **Business Impact**:
   * Dissatisfaction with queue times and costs mean that customers are deterred from visiting again or encouraging others to visit. 
   * The business should focus on addressing crowd management and cost perception issues to retain and attract visitors.
 
 ### 2. How to do guest segmentation?
 * **Data and Analysis**: We used guest demographics and behavioural attributes to build a model predicting spender type using Random Forest. As our survey responses are low, variance is a major concern in this prediction problem, hence ensemble methods like Random Forest helps reduce the variance. The top 5 influential features of spender type were preferred ride intensity, age, gender, frequency of visit and monthly income. 
 * **Key Insight**: Guests who are adults and visit theme parks fewer than once every year who prefer medium and high intensity rides are more likely to be high spenders. We have defined high spenders as guests who spend the most money on merchandise. 
-* **Business Impact**: To increase revenue, the business should focus on strategies to entice high spenders to visit their theme park more frequently.
+* **Business Impact**: 
+  * To increase revenue, the business should focus on strategies to entice high spenders to visit their theme park more frequently.
 
 ### 3. Guest Journey Patterns
 * **Data and Analysis**:
