@@ -1,7 +1,11 @@
-Welcome to the DSA3101-Group5 wiki!
-# Enhancing Guest Experience through Data-Driven Journey Mapping and Analysis
 ## Project Overview
-200-250 words
+A guest's experience in a theme park is a dominant factor in defining the success of a company in the theme park industry. Factors that contribute to the quality of the experiences include the theming of the park, quality of the attractions and crowd management. (Pikkemaat et al, 2007)
+
+This project aims to enhance the guest experience in Universal Studios Singapore (USS) by improving guest satisfaction while increasing revenue and operational efficiency. 
+
+As satisfaction directly impacts the loyalty and likelihood of repeat visits of the guests (Klara, 2014), a memorable experience can encourage guests to have a positive association with the theme park. As such, guests may choose to spend more in the theme park knowing that the money spent is well worth the experience. Guests may also share their positive experiences with others and recommend USS, attracting new visitors and further driving revenue. However, a negative experience may instead lead to frustration, negative online reviews, and possibly lost revenue. There is hence a need to effectively manage resources and handle guest pain points to mitigate the negative guest experience. 
+
+USS generally receives mixed sentiments towards its attractions and given its spatial limitations, USS can't upscale into the size and extent of Universal theme parks elsewhere. With these constraints, enhancing guest experiences through alternative means is therefore essential for USS to maintain a competitive edge and stay profitable and successful as the world’s smallest Universal theme park in a highly competitive industry. 
 
 ## Our 10 business questions
 
@@ -19,9 +23,11 @@ Welcome to the DSA3101-Group5 wiki!
   * To increase revenue, the business should focus on strategies to entice high spenders to visit their theme park more frequently.
 
 ### 3. Guest Journey Patterns
-* **Data and Analysis**:
-* **Key Insight**:
+* **Data and Analysis**: Sequence analysis was conducted on guest navigation patterns through comparing the order of zones visited throughout their day. Data is segmented based on guests’ ride intensity preferences to identify any distinct movement characteristics in USS.
+* **Key Insight**: There are strong relations in the varying ride intensity preferences and the guests’ choice of exploration in USS throughout their day. This opens opportunities for personalised experiences in the park based on their interests. Guests also tend to congregate in 1-2 zones in the middle of their day. Crowd levels will be expected to surge in these zones mid-day, resulting in long wait times for attractions.
 * **Business Impact**:
+   * Look into further developing their mobile application to enhance guest experiences by providing personalised systems, such as attraction filters or recommended itineraries based on interests
+   * Consider placing game booths near crowded attractions as a form of crowd dispersal and entertainment to keep guests engaged and reduce perceived wait time, while generating additional revenue.
 
 ### 4. Impact of Marketing Strategies on Guest Behaviour
 * **Data and Analysis**: We analysed USS’ Instagram posts by classifying them into different marketing categories and evaluating their engagement metrics. We supplemented it with survey responses on guests' marketing preferences and visit motivations.
