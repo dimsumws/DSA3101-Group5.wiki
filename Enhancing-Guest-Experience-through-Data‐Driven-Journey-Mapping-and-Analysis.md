@@ -30,7 +30,7 @@ USS generally receives mixed sentiments towards its attractions and given its sp
    * Consider placing game booths near crowded attractions as a form of crowd dispersal and entertainment to keep guests engaged and reduce perceived wait time, while generating additional revenue.
 
 ### 4. Impact of Marketing Strategies on Guest Behaviour
-* **Data and Analysis**: We analysed USS’ Instagram posts by classifying them into different marketing categories and evaluating their engagement metrics. We supplemented it with survey responses on guests' marketing preferences and visit motivations.
+* **Data and Analysis**: We classified USS’ Instagram posts into different marketing categories and evaluated their engagement metrics. We supplemented it with survey responses on guests' marketing preferences and visit motivations.
 * **Key Insight**: Discounts, bundles, and special offers (deals_promotions) are the most effective marketing strategies. The most common reason for visiting among rare, traveller and moderate visitors is to spend time with family and friends (social). Marketing strategies that emphasise exclusive experiences and premium offerings (high_value) and seasonal excitement and fear appeal (halloween) have the highest engagement. Additionally, engagement is higher from July to October. 
 ![Screenshot 2025-03-26 185319](https://github.com/user-attachments/assets/39fe2e30-9c7c-4067-bd93-72c3014d83c9)
 Higher engagement suggests that marketing strategies have attracted more guests interested in premium and family-oriented experiences recently.
