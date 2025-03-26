@@ -68,10 +68,11 @@ Marketing strategies have attracted more guests interested in premium and family
 
 ### 9. Predicting Guest Complaints and Service Recovery
 * **Data and Analysis**: We did sentiment analysis using VADER and identified pre-determined high-risk keywords based on negative reviews in Google and TripAdvisor data. We crafted a standardized risk rating and corresponding risk label (low, medium, high). We used machine learning models such as logistics regression, decision tree and ensemble techniques to build our prediction model. We evaluated the models’ performance using metrics such as accuracy, precision and recall with cross-validation.
-* **Key Insight**:
-Unsatisfactory review is strongly linked to the following factors: Long wait times, expensive tickets and passes and technical faults. We were able to implement a model that performed great based on our performance metrics. We could expand this model to a live feedback system to capture timely feedback and execute actions to prevent more high-risk interactions.
+* **Key Insight**: Unsatisfactory review is strongly linked to the following factors: Long wait times, expensive tickets and passes and technical faults. We were able to implement a model that performed great based on our performance metrics. We could expand this model to a live feedback system to capture timely feedback and execute actions to prevent more high-risk interactions.
 
-* **Business Impact**:
+* **Business Impact**: The new system will allow USS management to quickly detect potential issues in the theme park and devise immediate action to resolve the situation. This will help optimize staff allocation during high traffic periods and improve staff reaction time to incidents likely to negatively affect guest experience. On the consumer side, guests will be able to give immediate feedback and notice to USS staff when they face issues or potential risks during their time in USS, prompting immediate action from staff, thus improving overall guest satisfaction and trust in USS operations. This will encourage more guests to return to USS with a greater sense of safety.
+
+
 
 ### 10. IoT Data Integration for Experience Optimisation
 * **Data and Analysis**:
