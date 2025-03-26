@@ -1,5 +1,5 @@
 ## Project Overview
-A guest's experience in a theme park is a dominant factor in defining the success of a company in the theme park industry. Factors that contribute to the quality of the experiences include the theming of the park, quality of the attractions and crowd management. (Pikkemaat et al, 2007)
+A guest's experience in a theme park is a dominant factor in defining the success of a company in the theme park industry. Factors that contribute to the quality of the experiences include the theming of the park, quality of the attractions and crowd management (Pikkemaat et al, 2007).
 
 This project aims to enhance the guest experience in Universal Studios Singapore (USS) by improving guest satisfaction while increasing revenue and operational efficiency. 
 
