@@ -33,9 +33,14 @@ Marketing strategies have attracted more guests interested in premium and family
   * Host high-value experiences from July to October to encourage increased spending.
 
 ### 5. External Factors and Guest Segmentation
-* **Data and Analysis**:
-* **Key Insight**:
+* **Data and Analysis**:　We analysed external factors affecting ride wait times using data on wait durations, tourist demographics, weather, and holidays.
+* **Key Insight**:　Wait times and tourist numbers peak in February and July, aligning with winter and summer breaks in China. Chinese tourists, Singapore’s top spenders and largest visitor group (STB, 2024), drive these spikes. July sees more younger tourists who prefer higher intensity rides. Rainy days lead to lower wait times and a shift toward lower intensity rides.
+
 * **Business Impact**:
+  * With lower intensity rides, it correlates to higher propensity to spend on merchandise and transport.
+  * Dry days see a higher proportion of spending on F&B. 
+  * A focus on Chinese tourists’ propensity to spend during the peak periods would aid in an increase in revenue. 
+  * Lower allocation of manpower during rainy days allows for saving operation costs.
 
 ### 6. Building Demand Prediction Models for Attractions and Services.
 * **Data and Analysis**: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
