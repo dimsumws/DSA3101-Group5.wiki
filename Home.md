@@ -5,9 +5,9 @@ Welcome to the DSA3101-Group5 wiki!
 
 ## Our 10 business questions
 
-### Question 1: Key factors affecting customer satisfaction and what metrics to use?
-* **Data Collection**: We used the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) to measure loyalty and satisfaction. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point) and too many (10-point), thus generating meaningful data without overwhelming respondents with too many choices.
-* **Key Insight**: visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
+### Question 1: Key factors affecting customer satisfaction and metrics used?
+* **Data Collection**: We used the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) on our Survey results to measure loyalty and satisfaction. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point) and too many (10-point), thus generating meaningful data without overwhelming respondents with too many choices.
+* **Key Insight**: visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
 * **Business Impact**:
   * Dissatisfaction with queue times and costs mean that customers are deterred from visiting again or encouraging others to visit. 
   * The business should focus on addressing crowd management and cost perception issues to retain and attract visitors.
