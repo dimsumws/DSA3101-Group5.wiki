@@ -1,0 +1,5 @@
+In conclusion, the aforementioned recommendations and insights are crucial in enhancing guest satisfaction and operational efficiency, increasing USS’s profitability.
+
+However, due to the limitations of the data that we were able to obtain, there might be some behaviour that is not documented/supported by data. Our next steps are to expand IoT integrations for real-time data collection and continuously capture live guest feedback. Addressing current data limitations, particularly through extensive real-world data collection, will allow USS to make informed, agile decisions and ensure long-term competitiveness in the theme park industry and profitability. 
+
+USS can also consider investing time and resources into developing the current mobile application into a more interactive and informative version, which brings greater utility. Features that could be added include guest location tracking, mobile games and real-time weather updates. Such implementation provides guests with entertainment and valuable information, which improves guests' experience and makes them feel valued.
