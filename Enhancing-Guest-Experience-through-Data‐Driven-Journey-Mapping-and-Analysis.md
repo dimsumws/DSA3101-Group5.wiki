@@ -73,14 +73,11 @@ USS generally receives mixed sentiments towards its attractions and given its sp
 ### 9. Predicting Guest Complaints and Service Recovery
 * **Data and Analysis**: We did sentiment analysis using VADER and identified pre-determined high-risk keywords based on negative reviews in Google and TripAdvisor data. We crafted a standardized risk rating and corresponding risk label (low, medium, high). We used machine learning models such as logistics regression, decision tree and ensemble techniques to build our prediction model. We evaluated the models’ performance using metrics such as accuracy, precision and recall with cross-validation.
 * **Key Insight**: Unsatisfactory review is strongly linked to the following factors: Long wait times, expensive tickets and passes and technical faults, which supports our survey results. We were able to implement a model that performed great based on our performance metrics. We could expand this model to a live feedback system to capture timely feedback and execute actions to prevent more high-risk interactions.
-
 * **Business Impact**: 
   * Allow USS management to quickly detect potential issues in the theme park and devise immediate action to resolve the situation. 
   * Optimize staff allocation during high traffic periods and improve staff reaction time to incidents likely to negatively affect guest experience. 
   * Guests will be able to give immediate feedback and notice to USS staff when they face issues or potential risks during their time in USS
   * Improve overall guest satisfaction and trust in USS operations and encourage more guests to return to USS with a greater sense of safety.
-
-
 
 ### 10. IoT Data Integration for Experience Optimization
 * **Data and Analysis**: We did sentiment analysis using VADER on the review data of USS from TripAdvisor to identify common praises and complaints. Then, we did competitor analysis to explore how IoT can be potentially used to improve operations and satisfaction.
