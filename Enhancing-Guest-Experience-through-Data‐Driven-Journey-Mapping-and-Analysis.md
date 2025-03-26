@@ -9,14 +9,14 @@ USS generally receives mixed sentiments towards its attractions and given its sp
 
 ## Our 10 business questions
 
-### 1. Key factors affecting customer satisfaction and metrics used?
+### 1. Key Factors Influencing Guest Satisfaction
 * **Data Collection**: We used the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) on our Survey results to measure loyalty and satisfaction. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point) and too many (10-point), thus generating meaningful data without overwhelming respondents with too many choices.
 * **Key Insight**: visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
 * **Business Impact**:
   * Dissatisfaction with queue times and costs mean that customers are deterred from visiting again or encouraging others to visit. 
   * The business should focus on addressing crowd management and cost perception issues to retain and attract visitors.
 
-### 2. How to do guest segmentation?
+### 2. Guest Segmentation
 * **Data and Analysis**: We used guest demographics and behavioural attributes to build a model predicting spender type using Random Forest. As our survey responses are low, variance is a major concern in this prediction problem, hence ensemble methods like Random Forest helps reduce the variance. The top 5 influential features of spender type were preferred ride intensity, age, gender, frequency of visit and monthly income. 
 * **Key Insight**: Guests who are adults and visit theme parks fewer than once every year who prefer medium and high intensity rides are more likely to be high spenders. We have defined high spenders as guests who spend the most money on merchandise. 
 * **Business Impact**: 
@@ -46,7 +46,7 @@ USS generally receives mixed sentiments towards its attractions and given its sp
   * A focus on Chinese tourists’ propensity to spend during the peak periods would aid in an increase in revenue. 
   * Lower allocation of manpower during rainy days allows for saving operation costs.
 
-### 6. Building Demand Prediction Models for Attractions and Services.
+### 6. Demand Prediction for Attractions and Services
 * **Data and Analysis**: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
 * **Key Insights**: Our finalized model achieved strong performance (RMSE: 2.48, R²: 0.915). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
 * **Business Impact**:
@@ -54,7 +54,7 @@ USS generally receives mixed sentiments towards its attractions and given its sp
   * Enables integration with workforce optimization tools to dynamically adjust staffing, reduce wait times, and enhance guest experience.
   * Methodology is adaptable to other demand-related variables, supporting broader operational forecasting across the park.
 
-### 7. How to optimize attraction layouts and schedule?
+### 7. Optimisation of Attraction Layouts and Schedules
 * **Data and Analysis**: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
 * **Key Insight**: Reducing perceived wait times (Blumenfeld, 2022) without altering physical infrastructure proves profitable since prolonged wait times drive increased Fast Pass sales (Hernandez-Maskivker et al., 2016) and higher spending on food and merchandise while maintaining consumer satisfaction. Encouraging online ordering for food (Florida, 2024) and merchandise reduces friction caused by physical queues, thus boosting sales opportunities. 
 * **Business Impact**:
