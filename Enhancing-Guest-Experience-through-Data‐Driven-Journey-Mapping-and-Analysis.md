@@ -52,7 +52,7 @@ USS generally receives mixed sentiments towards its attractions and given its sp
 * **Business Impact**:
   * Improves staff and resource planning through accurate daily demand forecasts; can be extended to intraday ride-level predictions.
   * Enables integration with workforce optimization tools to dynamically adjust staffing, reduce wait times, and enhance guest experience.
-  * Methodology is adaptable to other demand-related variables (e.g. Figure _), supporting broader operational forecasting across the park.
+  * Methodology is adaptable to other demand-related variables, supporting broader operational forecasting across the park.
 
 ### 7. How to optimize attraction layouts and schedule?
 * **Data and Analysis**: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
@@ -123,7 +123,12 @@ USS can also work on managing operational inefficiencies through:
   * Implement self-service kiosks at dining outlets to reduce operational costs
 
 ## Conclusion and Next Steps
-100-150 words
+
+In conclusion, the aforementioned recommendations and insights are crucial in enhancing guest satisfaction and operational efficiency, increasing USS’s profitability.
+
+However, due to the limitations of the data that we were able to obtain, there might be some behaviour that is not documented/supported by data. Our next steps are to expand IoT integrations for real-time data collection and continuously capture live guest feedback. Addressing current data limitations, particularly through extensive real-world data collection, will allow USS to make informed, agile decisions and ensure long-term competitiveness in the theme park industry and profitability. 
+
+USS can also consider investing time and resources into developing the current mobile application into a more interactive and informative version, which brings greater utility. Features that could be added include guest location tracking, mobile games and real-time weather updates. Such implementation provides guests with entertainment and valuable information, which improves guests' experience and makes them feel valued.
 
 ## References
 Pikkemaat, Birgit & Schuckert, Markus. (2007). Success factors of theme parks - An exploratory study. Tourism. 55. 197-208. 
