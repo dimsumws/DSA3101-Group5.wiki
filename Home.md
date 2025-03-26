@@ -63,9 +63,12 @@ Welcome to the DSA3101-Group5 wiki!
   * Strategically position merchandise shops near dining areas and integrate merchandise suggestions within online ordering platforms, creating seamless purchasing opportunities.
 
 ### 8. Resource Allocation for Demand Variability
-* **Data and Analysis**:
-* **Key Insight**:
+* **Data and Analysis**: We analysed hourly and monthly wait time trends alongside survey data on guest preferences, queue satisfaction, and perceived staff adequacy. Regular operations and seasonal events were segmented to assess fluctuations in guest flow and service expectations. An optimisation model was also built to allocate staff dynamically across the day based on forecasted demand.
+* **Key Insight**: Visitor traffic typically peaks between 11am-3pm on regular days, with extended surges during special events like Halloween. While guests rated staff as friendly and adequate, queue satisfaction remained low, suggesting staff deployment doesn't align with demand patterns. Our model reinforced this by allocating peak coverage hours that diverged from uniform scheduling.
 * **Business Impact**:
+  * Cross-train staff for flexible roles and deploy floating staff based on model-driven forecasts, improving coverage during surges without increasing headcount
+  * Use kiosks to reduce reliance on F&B manpower, lowering operational costs
+  * Hire part-timers during peak periods to offer support without long-term commitments
 
 ### 9. Predicting Guest Complaints and Service Recovery
 * **Data and Analysis**:
