@@ -67,7 +67,7 @@ Welcome to the DSA3101-Group5 wiki!
 * **Key Insight**: Visitor traffic typically peaks between 11am-3pm on regular days, with extended surges during special events like Halloween. While guests rated staff as friendly and adequate, queue satisfaction remained low, suggesting staff deployment doesn't align with demand patterns. Our model reinforced this by allocating peak coverage hours that diverged from uniform scheduling.
 * **Business Impact**:
   * Cross-train staff for flexible roles and deploy floating staff based on model-driven forecasts, improving coverage during surges without increasing headcount
-  * Use kiosks to reduce reliance on F&B manpower, lowering operational costs
+  * Use kiosks to reduce reliance on F&B manpower (Wendover, 2024), lowering operational costs
   * Hire part-timers during peak periods to offer support without long-term commitments
 
 ### 9. Predicting Guest Complaints and Service Recovery
@@ -102,3 +102,5 @@ Florida, U. of S. (2024). Digital food ordering drives increased indulgence and 
 Godovykh, M., Milman, A., & Tasci, A. D. A. (2019). Theme park experience: Factors
 explaining amount of pleasure from a visit, time allocation for activities, perceived value,
 queuing quality, satisfaction, and loyalty. Journal of Tourism and Leisure Studies, 4(2), 1-21.
+
+“The $2.1 Billion Mcdonald’s Machine,” Wendover Productions (2024) https://www.youtube.com/watch?v=BKX6EhDrgqQ 
