@@ -73,7 +73,7 @@ Welcome to the DSA3101-Group5 wiki!
   * Hire part-timers during peak periods to offer support without long-term commitments
 
 ### 9. Predicting Guest Complaints and Service Recovery
-* **Data and Analysis**:
+* **Data and Analysis**: We did sentiment analysis using VADER and identified pre-determined high-risk keywords based on negative reviews in Google and TripAdvisor data. We crafted a standardized risk rating and corresponding risk label (low, medium, high). We used machine learning models such as logistics regression, decision tree and ensemble techniques to build our prediction model. We evaluated the models’ performance using metrics such as accuracy, precision and recall with cross-validation.
 * **Key Insight**:
 * **Business Impact**:
 
