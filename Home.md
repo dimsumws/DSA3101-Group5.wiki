@@ -1,26 +1,39 @@
 Welcome to the DSA3101-Group5 wiki!
-
-# Project Overview
+# Enhancing Guest Experience through Data-Driven Journey Mapping and Analysis
+## Project Overview
 200-250 words
 
-# Answers to the 10 business questions
-1200-1500 words - about 120-150 words
+## Our 10 business questions
 
-1. What are the key factors affecting customer satisfaction and what metrics to use to measure?
-* Data Collection: Using a 7-point Likert Scale (1=strongly disagree, 7=strongly agree) allows us to apply the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) metric. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point scale) and too many (10-point scale), thus allowing us to generate meaningful data without overwhelming respondents with too many choices.
-* Key Insight: NPS and CSAT, indicates that visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
-* Business Impact:
+### 1. What are the key factors affecting customer satisfaction and what metrics to use to measure?
+* **Data Collection**: Using a 7-point Likert Scale (1=strongly disagree, 7=strongly agree) allows us to apply the Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT) metric. While these usually relate to a 10-point scale, our 7-point scale still provides a balanced middle ground between too few response options (5-point scale) and too many (10-point scale), thus allowing us to generate meaningful data without overwhelming respondents with too many choices.
+* **Key Insight**: NPS and CSAT, indicates that visitors to USS are unlikely to revisit. Furthermore, while customers are satisfied with touchpoints related to staff, cleanliness, facilities, navigation and attractions, customers are unsatisfied with their experiences with queue-times, costs and the current solution to wait-times(express pass).
+* **Business Impact**:
   * Provide better solutions to wait-times like virtual lines (Godovykh et.al, 2019)
   * Enhance Customer Loyalty/Retention through loyalty programs and addressing dissatisfaction at touchpoints
 
+### 2. How to do guest segmentation?
+* **Data and Analysis**: We used guest demographics and behavioural attributes to build a model predicting spender type using Random Forest. As our survey responses are low, variance is a major concern in this prediction problem, hence ensemble methods like Random Forest helps reduce the variance. The top 5 influential features of spender type were preferred ride intensity, age, gender, frequency of visit and monthly income. 
+* **Key Insight**: Guests who are adults and visit theme parks fewer than once every year who prefer medium and high intensity rides are more likely to be high spenders. We have defined high spenders as guests who spend the most money on merchandise. 
+* **Business Impact**: To increase revenue, the business should focus on strategies to entice adult guests to visit their theme park more frequently, such as more frequent renovations of the park and celebrating more special events apart from Halloween and Christmas. 
 
-2. How to do guest segmentation?
-* Data and Analysis: We used guest demographics and behavioural attributes to build a model predicting spender type using Random Forest. As our survey responses are low, variance is a major concern in this prediction problem, hence ensemble methods like Random Forest helps reduce the variance. The top 5 influential features of spender type were preferred ride intensity, age, gender, frequency of visit and monthly income. 
-* Key Insight: Guests who are adults and visit theme parks fewer than once every year who prefer medium and high intensity rides are more likely to be high spenders. We have defined high spenders as guests who spend the most money on merchandise. 
-* Business Impact: To increase revenue, the business should focus on strategies to entice adult guests to visit their theme park more frequently, such as more frequent renovations of the park and celebrating more special events apart from Halloween and Christmas. 
+### 3. Guest Journey Patterns
+* **Data and Analysis**:
+* **Key Insight**:
+* **Business Impact**:
 
-6. Building Demand Prediction Models for Attractions and Services.
-* Data and Analysis: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
+### 4. Impact of Marketing Strategies on Guest Behaviour
+* **Data and Analysis**:
+* **Key Insight**:
+* **Business Impact**:
+
+### 5. External Factors and Guest Segmentation
+* **Data and Analysis**:
+* **Key Insight**:
+* **Business Impact**:
+
+### 6. Building Demand Prediction Models for Attractions and Services.
+* **Data and Analysis**: We used real-world average ride wait time data (Dec 2023–Feb 2025), weather readings, and event data to build a predictive model for wait times at USS. To expand historical coverage, we generated synthetic wait time data (2017–Nov 2022) using a supervised learning approach trained on real-world data.
 
 <table align="center">
   <tr>
@@ -35,34 +48,52 @@ Welcome to the DSA3101-Group5 wiki!
   </tr>
 </table>
 
-* Key Insights: Our finalized model achieved strong performance (RMSE: 2.48, R²: 0.915). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
-* Business Impact:
+* **Key Insights**: Our finalized model achieved strong performance (RMSE: 2.48, R²: 0.915). Wait times from the previous 1–3 days were the most predictive features, while weather and event data had lower importance, highlighting the time-sensitive nature of demand.
+* **Business Impact**:
   * Improves staff and resource planning through accurate daily demand forecasts; can be extended to intraday ride-level predictions.
   * Enables integration with workforce optimization tools to dynamically adjust staffing, reduce wait times, and enhance guest experience.
   * Methodology is adaptable to other demand-related variables (e.g. Figure _), supporting broader operational forecasting across the park.
 
-7. How to optimize attraction layouts and schedule?
-* Data and Analysis: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
-* Key Insight: Reducing perceived wait times (Blumenfeld, 2022) without altering physical infrastructure proves profitable since prolonged wait times drive increased Fast Pass sales (Hernandez-Maskivker et al., 2016)and higher spending on food and merchandise while maintaining consumer satisfaction. Encouraging online ordering for food (Florida, 2024) and merchandise reduces friction caused by physical queues, thus boosting sales opportunities. 
-* Business Impact:
+### 7. How to optimize attraction layouts and schedule?
+* **Data and Analysis**: We analysed visitor wait times and spending behavior, and decided to focus on reducing perceived rather than actual queue times due to the difficulty of moving ride infrastructures. Food ordering and merchandise purchasing behaviors were also evaluated to streamline guest experiences as queues can significantly deter visitor purchases (Omnico, 2018).
+* **Key Insight**: Reducing perceived wait times (Blumenfeld, 2022) without altering physical infrastructure proves profitable since prolonged wait times drive increased Fast Pass sales (Hernandez-Maskivker et al., 2016)and higher spending on food and merchandise while maintaining consumer satisfaction. Encouraging online ordering for food (Florida, 2024) and merchandise reduces friction caused by physical queues, thus boosting sales opportunities. 
+* **Business Impact**:
   * Offer interactive entertainment during peak queue times to significantly reduce perceived waiting.
   * Encourage online ordering to bypass physical queues, directly addressing the issue that queues deter purchases.
   * Strategically position merchandise shops near dining areas and integrate merchandise suggestions within online ordering platforms, creating seamless purchasing opportunities.
 
+### 8. Resource Allocation for Demand Variability
+* **Data and Analysis**:
+* **Key Insight**:
+* **Business Impact**:
 
-# Insights and Business Impact
+### 9. Predicting Guest Complaints and Service Recovery
+* **Data and Analysis**:
+* **Key Insight**:
+* **Business Impact**:
+
+### 10. IoT Data Integration for Experience Optimisation
+* **Data and Analysis**:
+* **Key Insight**:
+* **Business Impact**:
+
+
+## Insights and Business Impact
 100-150 words
 
-# Recommendations
+## Recommendations
 100-150 words
 
-# Conclusion and Next Steps
+## Conclusion and Next Steps
 100-150 words
 
 ## References
 Omnico. (2018, June 26). 75% of US theme park visitors won’t buy food and beverage if there are queues finds omnico. PR Newswire: press release distribution, targeting, monitoring and marketing. https://www.prnewswire.com/news-releases/75-of-us-theme-park-visitors-wont-buy-food-and-beverage-if-there-are-queues-finds-omnico-664140953.html
+
 Blumenfeld, J. (2022, February 15). Attraction wait times skewer perceived value. Arival. https://arival.travel/article/attraction-waiting-times-skewer-perceived-value/
+
 Hernandez-Maskivker, G., Ryan, G., & a del Mar Pàmies, M. (2016). Waiting Times At Theme Parks: How Managers Interpret Waiting. TOURISMOS: AN INTERNATIONAL MULTIDISCIPLINARY JOURNAL OF TOURISM, 11(4), 158–184.
+
 Florida, U. of S. (2024). Digital food ordering drives increased indulgence and spending, USF Study reveals. Welcome to the University of South Florida. https://www.usf.edu/news/2024/digital-food-ordering-drives-increased-indulgence-and-spending-usf-study-reveals.aspx
 
 Godovykh, M., Milman, A., & Tasci, A. D. A. (2019). Theme park experience: Factors
