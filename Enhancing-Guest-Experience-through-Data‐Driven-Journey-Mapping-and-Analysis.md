@@ -83,11 +83,12 @@ Higher engagement suggests that marketing strategies have attracted more guests 
 
 
 
-### 10. IoT Data Integration for Experience Optimisation
-* **Data and Analysis**:
-* **Key Insight**:
-* **Business Impact**:
-
+### 10. IoT Data Integration for Experience Optimization
+* **Data and Analysis**: We did sentiment analysis using VADER on the review data of USS from TripAdvisor to identify common praises and complaints. Then, we did competitor analysis to explore how IoT can be potentially used to improve operations and satisfaction.
+* **Key insights**: Guest satisfaction is tied to the following factors: Queues, Cost, and Ride experiences. IoT is currently used in areas such as guest tracking (Cogniteq, 2022),  queue management (Wavetec, 2025.) and personalized advertisements. 
+* **Business Impact**: 
+  * Guest tracking allows businesses to better understand traffic flow within the park, helping businesses to better predict and allocate resources. (Franco et al., 2024) According to queue theory, poor queue management could cost businesses due to customers’ perceived trade-offs. As customers get frustrated, they are less likely to spend and return. 
+  *Personalized advertisements nudge guests toward purchases by offering timely, relevant promotions, enhancing both spending and satisfaction. Beyond sales, they help sell the overall experience, making visits more engaging and memorable (Reena & Udita, 2020)
 
 ## Insights and Business Impact
 100-150 words
